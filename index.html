@@ -1,43 +1,81 @@
 <!doctype html>
 <html lang="es">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101722">
-<meta name="description" content="Samuel Rivas — Desarrollador web y móvil. Desarrollo plataformas digitales, sistemas empresariales, APIs y aplicaciones Android.">
-<meta property="og:title" content="Samuel Rivas | Desarrollador Web & Mobile"><meta property="og:description" content="Software útil, experiencias digitales y aplicaciones que resuelven problemas reales.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f2f1ec">
+<meta name="description" content="Samuel Rivas — Desarrollador web y móvil. Sistemas, plataformas digitales, APIs y aplicaciones Android.">
+<meta property="og:title" content="Samuel Rivas — Desarrollador Web & Mobile">
+<meta property="og:description" content="Diseño y desarrollo de plataformas web, sistemas y aplicaciones móviles.">
 <title>Samuel Rivas — Desarrollador Web & Mobile</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./styles.css?v=20261220-4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css?v=20261220-5">
 </head>
 <body>
-<header class="header"><a class="logo" href="#inicio"><span class="logo-mark">SR</span><span>SAMUEL RIVAS<small>WEB & MOBILE DEVELOPER</small></span></a>
-<button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false"><i></i><i></i></button>
-<nav class="nav"><a href="#perfil">Perfil</a><a href="#trabajo">Proyectos</a><a href="#stack">Tecnologías</a><a href="#contacto" class="nav-cta">Hablemos <b>↗</b></a></nav></header>
+<header class="site-header">
+  <a class="brand" href="#inicio" aria-label="Samuel Rivas, inicio"><span class="brand-symbol">SR<span>.</span></span><span class="brand-name">SAMUEL RIVAS<small>WEB & MOBILE DEVELOPER</small></span></a>
+  <nav class="main-nav" aria-label="Navegación principal"><a href="#proyectos">Proyectos</a><a href="#perfil">Perfil</a><a href="#contacto" class="nav-contact">Hablemos <span>↗</span></a></nav>
+  <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+</header>
 <main id="inicio">
 <section class="hero">
-<div class="hero-main"><div class="availability"><i></i> DISPONIBLE PARA NUEVOS PROYECTOS</div><p class="kicker">DESARROLLO DE SOFTWARE · PIURA, PERÚ</p>
-<h1>Diseño y desarrollo<br>software que <em>sí</em><br>resuelve problemas.</h1>
-<p class="hero-lead">Soy Samuel, desarrollador web y móvil. Creo plataformas digitales, sistemas empresariales, APIs y aplicaciones Android, conectando diseño, tecnología y lógica de negocio.</p>
-<div class="hero-actions"><a class="button button-primary" href="#trabajo">Ver proyectos <span>↘</span></a><a class="button button-quiet" href="https://wa.me/51940182733?text=Hola%20Samuel%2C%20vi%20tu%20portafolio%20y%20quiero%20conversar%20sobre%20un%20proyecto." target="_blank" rel="noopener">Contactar por WhatsApp <span>↗</span></a></div>
-<div class="hero-facts"><div><b>WEB</b><span>Plataformas & sistemas</span></div><div><b>MOBILE</b><span>Apps Android</span></div><div><b>BACKEND</b><span>APIs & automatización</span></div></div></div>
-<div class="hero-visual"><div class="visual-top"><span>CAPACIDADES / 01—03</span><span class="visual-live"><i></i> BUILDING DIGITAL PRODUCTS</span></div>
-<div class="visual-stage"><div class="stage-grid"></div><div class="stage-glow"></div><div class="code-panel"><div class="code-head"><span><i></i><i></i><i></i></span><small>product-architecture.js</small><b>•••</b></div><div class="code-body"><p><span class="code-purple">const</span> product = {</p><p class="indent"><span class="code-blue">interface</span>: <span class="code-green">'web'</span>,</p><p class="indent"><span class="code-blue">experience</span>: <span class="code-green">'mobile'</span>,</p><p class="indent"><span class="code-blue">backend</span>: <span class="code-green">'Laravel API'</span>,</p><p class="indent"><span class="code-blue">purpose</span>: <span class="code-green">'solve real problems'</span></p><p>};</p><div class="code-result"><span>✓</span> product.ready <b>200 OK</b></div></div></div>
-<div class="visual-card web-card"><div class="mini-browser"><i></i><i></i><i></i><span>WEB PLATFORM</span></div><div class="mini-layout"><aside></aside><div><i></i><i></i><b></b><b></b></div></div><label>01 / WEB</label></div>
-<div class="visual-card mobile-card"><div class="mini-phone"><div class="phone-notch"></div><span>APP</span><b>Ideas<br>into<br><em>action.</em></b><i></i><i></i><i></i></div><label>02 / MOBILE</label></div>
-<div class="visual-caption">FROM CONCEPT TO PRODUCTION <span>✳</span></div></div>
-<div class="visual-bottom"><span>FULL STACK DEVELOPMENT</span><span>DESIGN · ENGINEERING · DELIVERY</span></div></div>
-<a class="scroll-cue" href="#perfil">SCROLL PARA CONOCER MÁS <span>↓</span></a>
+  <div class="hero-topline"><span>PORTAFOLIO / 2026</span><span>PIURA, PERÚ <i class="status-dot"></i></span></div>
+  <div class="hero-copy">
+    <p class="eyebrow">DESARROLLADOR WEB & MÓVIL</p>
+    <h1>Samuel<br><span>Rivas<span class="period">.</span></span></h1>
+    <div class="hero-bottom">
+      <p>Construyo <strong>plataformas web, sistemas empresariales y aplicaciones móviles</strong>. Del diseño de interfaces al backend y la puesta en producción.</p>
+      <a class="round-link" href="#proyectos" aria-label="Ver proyectos"><span>VER<br>PROYECTOS</span><b>↓</b></a>
+    </div>
+  </div>
+  <div class="hero-art" aria-label="Diseño abstracto que representa desarrollo web y móvil">
+    <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+    <div class="art-cross cross-one">+</div><div class="art-cross cross-two">+</div>
+    <div class="art-core"><span>SR</span><small>DEVELOPER<br>PIURA · PE</small></div>
+    <div class="art-label label-left">WEB<br>APPLICATIONS</div><div class="art-label label-right">MOBILE<br>EXPERIENCES</div>
+    <div class="art-coordinate">05°11' S / 80°37' W</div>
+  </div>
+  <div class="hero-footer"><span>FRONTEND · BACKEND · MOBILE</span><span>DISPONIBLE PARA PROYECTOS <i class="status-dot"></i></span></div>
 </section>
-<div class="ticker"><div><span>WEB APPLICATIONS</span><b>✳</b><span>MOBILE DEVELOPMENT</span><b>✳</b><span>BUSINESS SYSTEMS</span><b>✳</b><span>API INTEGRATIONS</span><b>✳</b><span>WEB APPLICATIONS</span><b>✳</b><span>MOBILE DEVELOPMENT</span><b>✳</b><span>BUSINESS SYSTEMS</span><b>✳</b></div></div>
-<section class="profile section" id="perfil"><div class="section-label"><span>01 / PERFIL</span><b>TECNOLOGÍA CON PROPÓSITO</b></div><div class="profile-grid"><div><p class="eyebrow">UN POCO SOBRE MÍ</p><h2>Más que escribir código.<br><em>Construir soluciones.</em></h2></div><div class="profile-copy"><p class="profile-lead">Me involucro en todo el proceso: entender la necesidad, definir cómo debe funcionar, desarrollar la solución y llevarla a producción.</p><p>Trabajo principalmente con Laravel, Vue y tecnologías web modernas; también desarrollo aplicaciones móviles con Quasar y Capacitor. Me interesa crear productos claros, mantenibles y útiles para las personas que los utilizan.</p><div class="profile-sign"><span>SR</span><div><b>Samuel Rivas</b><small>DESARROLLADOR WEB & MÓVIL</small></div></div></div></div>
-<div class="capability-row"><article><span>01</span><b>Frontend</b><p>Interfaces cuidadas, rápidas y adaptables a cada pantalla.</p></article><article><span>02</span><b>Backend</b><p>Reglas de negocio, APIs, bases de datos e integraciones.</p></article><article><span>03</span><b>Mobile</b><p>Aplicaciones Android conectadas con servicios y plataformas.</p></article><article><span>04</span><b>Producto</b><p>Visión integral para convertir ideas en herramientas reales.</p></article></div></section>
-<section class="work section" id="trabajo"><div class="section-label"><span>02 / PROYECTOS SELECCIONADOS</span><b>TRABAJO EN PRODUCTOS REALES</b></div><div class="work-heading"><h2>Algunas cosas que<br><em>he construido.</em></h2><p>Proyectos propios y plataformas en las que he trabajado, desde sistemas de operación hasta experiencias móviles.</p></div>
-<div class="work-grid">
-<article class="work-item work-wide"><a class="project-image image-pos" href="https://kiopos.vercel.app" target="_blank" rel="noopener" aria-label="Abrir KioPOS"><img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fkiopos.vercel.app%2F?w=1400" alt="Captura real de la plataforma KioPOS" loading="lazy"><span class="image-overlay"></span><span class="image-tag">PLATAFORMA WEB · POS</span><span class="image-open">↗</span></a><div class="project-meta"><span>01 / RETAIL TECHNOLOGY</span><span>VUE · VITE · API</span></div><div class="project-description"><div><h3>KioPOS</h3><p>Plataforma de punto de venta para kioskos y pequeños comercios. Gestión de productos, stock, ventas y usuarios desde una interfaz web responsive.</p></div><a href="https://kiopos.vercel.app" target="_blank" rel="noopener" class="live-link">VISITAR PLATAFORMA ↗</a></div></article>
-<article class="work-item"><a class="project-image image-alert" href="https://piura-alerta.vercel.app" target="_blank" rel="noopener" aria-label="Abrir Piura Alerta"><img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fpiura-alerta.vercel.app%2F?w=1100" alt="Captura real de Piura Alerta" loading="lazy"><span class="image-overlay"></span><span class="image-tag">CIVIC TECH · MAPA</span><span class="image-open">↗</span></a><div class="project-meta"><span>02 / IMPACTO CIUDADANO</span><span>VUE · CLOUDFLARE</span></div><div class="project-description"><div><h3>Piura Alerta</h3><p>Plataforma comunitaria para compartir reportes e información local, con mapa y publicación de incidencias ciudadanas.</p></div><a href="https://piura-alerta.vercel.app" target="_blank" rel="noopener" class="live-link">VISITAR PLATAFORMA ↗</a></div></article>
-<article class="work-item"><div class="project-image image-billing"><div class="billing-art"><img src="https://raw.githubusercontent.com/perudev3/facturacion-api/main/public/branding/fiscora-logo.svg" alt="Identidad oficial de Fiscora" loading="lazy"><small>DOCUMENTOS ELECTRÓNICOS · PERÚ</small><strong>FACTURACIÓN<br><em>ELECTRÓNICA</em></strong><span>API REST · INTEGRACIÓN SUNAT</span></div><span class="image-tag">BACKEND · API</span></div><div class="project-meta"><span>03 / BUSINESS SOFTWARE</span><span>LARAVEL · PHP</span></div><div class="project-description"><div><h3>Facturación electrónica</h3><p>API para emisión de comprobantes electrónicos, integración SUNAT, firma digital, XML, CDR y representación PDF.</p></div><span class="project-status">API / BACKEND</span></div></article>
-<article class="work-item"><div class="project-image image-youpass"><div class="youpass-device"><div class="yp-notch"></div><div class="yp-screen"><img src="https://raw.githubusercontent.com/perudev3/YouPass-App/main/public/logo-sin-fondo.png" alt="Logo oficial de YouPass" loading="lazy"><small>EVENTOS & EXPERIENCIAS</small><b>Todo empieza<br>con un plan.</b><span>DESCUBRIR EVENTOS ↗</span></div></div><span class="image-tag">MOBILE APP · ANDROID</span></div><div class="project-meta"><span>04 / MOBILE EXPERIENCE</span><span>QUASAR · CAPACITOR</span></div><div class="project-description"><div><h3>YouPass</h3><p>Aplicación móvil orientada a eventos y compras, construida con Quasar y Capacitor e integrada con servicios backend.</p></div><span class="project-status">APLICACIÓN MÓVIL</span></div></article>
-</div><p class="work-note">Las imágenes de KioPOS y Piura Alerta se obtienen de sus plataformas publicadas. YouPass utiliza su recurso gráfico oficial; la pieza de facturación representa su identidad de producto, no una captura de pantalla.</p></section>
-<section class="stack section" id="stack"><div class="section-label"><span>03 / TECNOLOGÍAS</span><b>HERRAMIENTAS QUE UTILIZO</b></div><div class="stack-heading"><h2>La tecnología adecuada<br><em>para cada reto.</em></h2><p>Un stack versátil para desarrollar y conectar experiencias completas.</p></div><div class="stack-list"><div><span>01</span><b>Frontend</b><p>Vue.js · JavaScript · Quasar · HTML · CSS · Vite</p></div><div><span>02</span><b>Backend</b><p>PHP · Laravel · REST APIs · Composer</p></div><div><span>03</span><b>Mobile</b><p>Quasar · Capacitor · Android</p></div><div><span>04</span><b>Data & Cloud</b><p>MySQL · PostgreSQL · Supabase · Cloudflare · Vercel</p></div></div></section>
-<section class="contact section" id="contacto"><div class="contact-panel"><div class="contact-content"><p class="eyebrow">¿TIENES UN PROYECTO EN MENTE?</p><h2>Hablemos de<br><em>lo que sigue.</em></h2><p>Cuéntame qué necesitas desarrollar. Podemos conversar sobre tu idea, revisar el alcance y encontrar una solución que tenga sentido para tu negocio.</p><a class="button button-primary whatsapp-button" href="https://wa.me/51940182733?text=Hola%20Samuel%2C%20vi%20tu%20portafolio%20y%20quiero%20conversar%20sobre%20un%20proyecto." target="_blank" rel="noopener"><span class="wa-icon">◉</span> Escribirme por WhatsApp <b>↗</b></a><small class="contact-number">+51 940 182 733</small></div><div class="contact-side"><span class="contact-mark">SR<span>.</span></span><p>IDEAS CLARAS.<br>BUEN DISEÑO.<br><em>CÓDIGO SÓLIDO.</em></p><small>PIURA, PERÚ · DISPONIBLE PARA PROYECTOS</small></div></div><footer><span>© <b id="year"></b> SAMUEL RIVAS</span><span>DESARROLLADOR WEB & MÓVIL · PIURA, PERÚ</span><a href="#inicio">VOLVER ARRIBA ↑</a></footer></section>
-</main><script src="./script.js?v=20261220-4" defer></script></body></html>
+
+<section class="projects section-wrap" id="proyectos">
+  <div class="section-heading"><div><span class="section-index">01 / TRABAJO SELECCIONADO</span><h2>Proyectos<span class="period">.</span></h2></div><p>Productos y plataformas en los que he trabajado. Cada uno con un propósito, una interfaz y una arquitectura propia.</p></div>
+  <div class="project-list">
+    <article class="project project-featured">
+      <a class="project-visual visual-kio" href="https://kiopos.vercel.app/" target="_blank" rel="noopener" aria-label="Visitar KioPOS"><img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fkiopos.vercel.app%2F?w=1600" alt="Vista de KioPOS, plataforma de punto de venta" loading="lazy"><span class="visual-index">01</span><span class="visual-arrow">↗</span><span class="visual-caption">RETAIL MANAGEMENT / WEB APP</span></a>
+      <div class="project-info"><div><span class="project-type">PLATAFORMA WEB · COMERCIO</span><h3>KioPOS</h3><p>Sistema de punto de venta para kioskos, bodegas y minimarkets. Productos, inventario, ventas y gestión desde una sola plataforma.</p></div><div class="project-meta"><span>VUE.JS</span><span>API</span><span>VITE</span><a href="https://kiopos.vercel.app/" target="_blank" rel="noopener">VER PROYECTO ↗</a></div></div>
+    </article>
+    <article class="project">
+      <a class="project-visual visual-alert" href="https://piura-alerta.vercel.app/" target="_blank" rel="noopener" aria-label="Visitar Piura Alerta"><img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fpiura-alerta.vercel.app%2F?w=1200" alt="Vista de Piura Alerta, plataforma ciudadana" loading="lazy"><span class="visual-index">02</span><span class="visual-arrow">↗</span><span class="visual-caption">CIVIC TECH / MAP PLATFORM</span></a>
+      <div class="project-info"><div><span class="project-type">PLATAFORMA CIUDADANA</span><h3>Piura Alerta</h3><p>Plataforma de reportes ciudadanos con mapa, publicaciones e información local.</p></div><div class="project-meta"><span>VUE</span><span>CLOUDFLARE</span><a href="https://piura-alerta.vercel.app/" target="_blank" rel="noopener">VER PROYECTO ↗</a></div></div>
+    </article>
+    <article class="project">
+      <div class="project-visual visual-fiscora"><div class="fiscora-card"><img src="https://raw.githubusercontent.com/perudev3/facturacion-api/main/public/branding/fiscora-logo.svg" alt="Fiscora" loading="lazy"><span>FACTURACIÓN ELECTRÓNICA</span><strong>Comprobantes<br>sin complicaciones.</strong><small>API REST · INTEGRACIÓN SUNAT</small></div><span class="visual-index">03</span><span class="visual-caption">BACKEND / E-INVOICING</span></div>
+      <div class="project-info"><div><span class="project-type">API · FACTURACIÓN</span><h3>Fiscora</h3><p>Backend para integrar emisión de comprobantes electrónicos, firma, XML y comunicación con SUNAT.</p></div><div class="project-meta"><span>LARAVEL</span><span>PHP</span><span>REST API</span></div></div>
+    </article>
+    <article class="project">
+      <div class="project-visual visual-youpass"><div class="phone-mock"><div class="phone-camera"></div><div class="phone-screen"><img src="https://raw.githubusercontent.com/perudev3/YouPass-App/main/public/logo-sin-fondo.png" alt="YouPass" loading="lazy"><span>EVENTOS & EXPERIENCIAS</span><strong>Tu próximo<br>plan empieza aquí.</strong><i></i><i></i><b>EXPLORAR EVENTOS ↗</b></div></div><span class="visual-index">04</span><span class="visual-caption">MOBILE APP / ANDROID</span></div>
+      <div class="project-info"><div><span class="project-type">APLICACIÓN MÓVIL</span><h3>YouPass</h3><p>Experiencia móvil para descubrir y gestionar eventos, desarrollada con tecnologías web y empaquetada para Android.</p></div><div class="project-meta"><span>QUASAR</span><span>CAPACITOR</span><span>ANDROID</span></div></div>
+    </article>
+  </div>
+</section>
+
+<section class="profile section-wrap" id="perfil">
+  <div class="section-heading"><div><span class="section-index">02 / SOBRE MÍ</span><h2>Qué hago<span class="period">.</span></h2></div><p>Desarrollo de producto digital de principio a fin: interfaz, lógica, integraciones y experiencia móvil.</p></div>
+  <div class="profile-layout"><div class="profile-statement">Código, diseño<br>y producto<span class="period">.</span></div><div class="profile-details"><p class="profile-intro">Soy Samuel Rivas, desarrollador de software en Piura, Perú. Trabajo creando soluciones digitales para negocios y proyectos propios.</p><p>Mi trabajo combina desarrollo frontend y backend, diseño de bases de datos, APIs e implementación de aplicaciones móviles. Me gusta participar en todo el proceso y cuidar tanto el funcionamiento como la presentación de cada producto.</p><div class="services"><div><span>01</span><b>Desarrollo web</b><small>Plataformas, dashboards y sistemas de gestión.</small></div><div><span>02</span><b>Aplicaciones móviles</b><small>Experiencias Android con Quasar y Capacitor.</small></div><div><span>03</span><b>Backend & APIs</b><small>Laravel, integraciones y arquitectura de datos.</small></div></div></div></div>
+</section>
+
+<section class="toolkit section-wrap">
+  <div class="toolkit-title"><span class="section-index">03 / STACK</span><h2>Con qué<br>trabajo<span class="period">.</span></h2></div>
+  <div class="toolkit-groups"><div><span>FRONTEND</span><p>Vue.js <i>·</i> JavaScript <i>·</i> Quasar <i>·</i> HTML <i>·</i> CSS</p></div><div><span>BACKEND</span><p>PHP <i>·</i> Laravel <i>·</i> REST APIs <i>·</i> MySQL</p></div><div><span>MOBILE</span><p>Quasar <i>·</i> Capacitor <i>·</i> Android</p></div><div><span>DEPLOY & TOOLS</span><p>Git <i>·</i> Vercel <i>·</i> Cloudflare <i>·</i> Linux</p></div></div>
+</section>
+
+<section class="contact" id="contacto">
+  <div class="contact-inner"><span class="section-index">04 / CONTACTO</span><p class="contact-overline">¿TIENES UN PROYECTO?</p><h2>Hagámoslo<br><span>real.</span></h2><div class="contact-bottom"><p>Cuéntame qué tienes en mente.<br>Estoy disponible para conversar.</p><a href="https://wa.me/51940182733?text=Hola%20Samuel%2C%20vi%20tu%20portafolio%20y%20quiero%20conversar%20sobre%20un%20proyecto." target="_blank" rel="noopener" class="contact-button">HABLAR POR WHATSAPP <b>↗</b></a></div><div class="contact-decoration">SR<span>.</span></div></div>
+  <footer><span>© <b id="year"></b> SAMUEL RIVAS</span><span>DESARROLLADOR WEB & MÓVIL · PIURA, PERÚ</span><a href="#inicio">VOLVER ARRIBA ↑</a></footer>
+</section>
+</main>
+<script src="./script.js?v=20261220-5" defer></script>
+</body></html>
