@@ -2,33 +2,26 @@ const year=document.getElementById("year");
 if(year) year.textContent=new Date().getFullYear();
 
 const toggle=document.querySelector(".menu-toggle");
-const nav=document.querySelector(".main-nav");
+const nav=document.querySelector(".nav");
 if(toggle&&nav){
+  const closeMenu=()=>{
+    nav.classList.remove("open");
+    toggle.setAttribute("aria-expanded","false");
+    toggle.setAttribute("aria-label","Abrir menú");
+  };
   toggle.addEventListener("click",()=>{
-    const expanded=toggle.getAttribute("aria-expanded")==="true";
-    toggle.setAttribute("aria-expanded",String(!expanded));
-    toggle.setAttribute("aria-label",expanded?"Abrir menú":"Cerrar menú");
-    nav.classList.toggle("open",!expanded);
+    const open=toggle.getAttribute("aria-expanded")==="true";
+    toggle.setAttribute("aria-expanded",String(!open));
+    toggle.setAttribute("aria-label",open?"Abrir menú":"Cerrar menú");
+    nav.classList.toggle("open",!open);
   });
-  nav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{
-    nav.classList.remove("open");
-    toggle.setAttribute("aria-expanded","false");
-    toggle.setAttribute("aria-label","Abrir menú");
-  }));
+  nav.querySelectorAll("a").forEach(link=>link.addEventListener("click",closeMenu));
+  window.addEventListener("resize",()=>{if(window.innerWidth>700)closeMenu();});
 }
-window.addEventListener("resize",()=>{
-  if(window.innerWidth>700&&nav&&toggle){
-    nav.classList.remove("open");
-    toggle.setAttribute("aria-expanded","false");
-    toggle.setAttribute("aria-label","Abrir menú");
-  }
-});
 
-/* Si el servicio de captura no responde, conserva una composición limpia
-   y el enlace al proyecto, sin mostrar el icono de imagen rota. */
-document.querySelectorAll(".project-visual img").forEach(image=>{
+document.querySelectorAll(".work-image img").forEach(image=>{
   image.addEventListener("error",()=>{
-    image.style.display="none";
-    image.closest(".project-visual")?.classList.add("image-unavailable");
+    image.hidden=true;
+    image.closest(".work-image")?.classList.add("image-fallback");
   },{once:true});
 });
