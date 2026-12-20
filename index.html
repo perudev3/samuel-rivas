@@ -3,86 +3,116 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f5f2">
-  <meta name="description" content="Samuel Rivas — desarrollador Full Stack. Desarrollo de plataformas web, aplicaciones móviles, APIs y soluciones digitales para negocios.">
+  <meta name="theme-color" content="#f8f7f3">
+  <meta name="description" content="Samuel Rivas — desarrollador Full Stack. Creo plataformas web, aplicaciones móviles y soluciones digitales para negocios.">
+  <meta property="og:title" content="Samuel Rivas — Desarrollo digital con propósito">
+  <meta property="og:description" content="Web, mobile y software que convierte ideas en productos reales.">
   <title>Samuel Rivas — Full Stack Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="page-glow glow-one"></div><div class="page-glow glow-two"></div>
   <header class="topbar">
-    <a class="brand" href="#inicio" aria-label="Samuel Rivas, inicio">SR<span>.</span></a>
-    <nav aria-label="Navegación principal">
-      <a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a href="#habilidades">Habilidades</a><a href="#contacto" class="nav-contact">Hablemos ↗</a>
+    <a class="brand" href="#inicio" aria-label="Samuel Rivas, inicio"><span class="brand-mark">S<span>R</span></span><span class="brand-name">SAMUEL RIVAS<small>DEVELOPER / PERÚ</small></span></a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a href="#stack">Stack</a><a href="#contacto" class="nav-cta">Hablemos <span>↗</span></a>
     </nav>
-    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
   </header>
 
   <main>
     <section class="hero section" id="inicio">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> DESARROLLADOR WEB & MÓVIL · PERÚ</p>
-        <h1>Hola, soy<br><span>Samuel Rivas.</span></h1>
-        <p class="hero-lead">Convierto ideas en <strong>productos digitales</strong>: plataformas web, aplicaciones móviles y sistemas que resuelven problemas reales.</p>
-        <div class="hero-actions"><a class="button button-dark" href="#proyectos">Explorar proyectos <span>↘</span></a><a class="text-link" href="#contacto">Cuéntame tu idea ↗</a></div>
-        <div class="hero-meta"><span>FULL STACK DEVELOPMENT</span><span>WEB · MOBILE · API</span></div>
+        <div class="availability"><span class="pulse"></span> DISPONIBLE PARA NUEVOS PROYECTOS</div>
+        <p class="eyebrow">DESARROLLADOR FULL STACK <span>✳</span> PIURA, PERÚ</p>
+        <h1>Ideas que<br>merecen <span class="headline-accent">hacerse</span><br><span class="headline-outline">realidad.</span></h1>
+        <p class="hero-lead">Diseño y desarrollo <strong>productos digitales</strong> que ayudan a negocios y personas a avanzar. Desde una idea hasta una plataforma lista para usarse.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#proyectos">Ver mi trabajo <span>↘</span></a><a class="button button-ghost" href="#contacto">Hablemos de tu idea <span>↗</span></a></div>
+        <div class="hero-proof"><div class="proof-avatars"><span>JS</span><span>PHP</span><span>V</span></div><p><b>Frontend + Backend + Mobile</b><small>Una solución completa, de principio a fin.</small></p></div>
       </div>
-      <div class="hero-visual" aria-label="Código y desarrollo de software">
-        <div class="visual-top"><span>BUILD / CREATE / IMPROVE</span><span>01 — 03</span></div>
-        <div class="code-window">
-          <div class="window-dots"><i></i><i></i><i></i><span>developer.js</span></div>
-          <pre><code><span class="code-muted">const</span> developer = {
-  name: <span class="code-green">"Samuel Rivas"</span>,
-  focus: [
-    <span class="code-green">"Web applications"</span>,
-    <span class="code-green">"Mobile experiences"</span>,
-    <span class="code-green">"Business solutions"</span>
-  ],
-  mindset: <span class="code-green">"Build with purpose"</span>,
-  <span class="code-muted">create</span>() {
-    <span class="code-muted">return</span> ideas.<span class="code-blue">intoReality</span>();
-  }
-};</code></pre>
+      <div class="hero-stage" aria-label="Composición visual de desarrollo de software">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="stage-label label-top"><span class="tiny-dot"></span> DIGITAL CRAFT / 2026</div>
+        <div class="stage-card stage-main">
+          <div class="stage-card-head"><span><i></i><i></i><i></i></span><small>product.build()</small><b>•••</b></div>
+          <div class="stage-code"><span class="line-no">01</span><span class="syntax-purple">const</span> <b>idea</b> = <span class="syntax-orange">"tu negocio"</span>;<br><span class="line-no">02</span><span class="syntax-purple">const</span> <b>solution</b> = <span class="syntax-blue">build</span>(idea);<br><span class="line-no">03</span><span class="syntax-purple">return</span> <span class="syntax-green">solution</span>.<b>launch</span>();</div>
+          <div class="stage-progress"><span>BUILDING SOMETHING GREAT</span><b>100%</b><i><em></em></i></div>
         </div>
-        <div class="visual-note"><span>✳</span><p>Diseño funcional.<br> Código bien pensado.<br> Resultados reales.</p></div>
-        <div class="visual-index">SR / PORTFOLIO</div>
+        <div class="float-chip chip-web"><span class="chip-icon">⌘</span><span><b>WEB PLATFORMS</b><small>Experiencias intuitivas</small></span></div>
+        <div class="float-chip chip-mobile"><span class="chip-icon">▣</span><span><b>MOBILE APPS</b><small>En tu bolsillo</small></span></div>
+        <div class="float-chip chip-api"><span class="chip-icon">↗</span><span><b>APIs & SYSTEMS</b><small>Todo conectado</small></span></div>
+        <div class="stage-sticker">MAKE<br>IT<br><strong>REAL.</strong></div>
+        <div class="stage-caption">THOUGHTFUL DESIGN <span>×</span> SOLID CODE</div>
       </div>
+      <a class="scroll-cue" href="#sobre-mi"><span></span> SCROLL PARA CONOCER MÁS</a>
     </section>
 
-    <section class="intro-strip"><p>DESARROLLO CON PROPÓSITO</p><p>De la idea a una solución que funciona. <span>↗</span></p></section>
+    <div class="ticker" aria-label="Áreas de desarrollo"><div class="ticker-track"><span>WEB DEVELOPMENT</span><b>✳</b><span>MOBILE EXPERIENCES</span><b>✳</b><span>BUSINESS SOFTWARE</span><b>✳</b><span>API INTEGRATIONS</span><b>✳</b><span>WEB DEVELOPMENT</span><b>✳</b><span>MOBILE EXPERIENCES</span><b>✳</b><span>BUSINESS SOFTWARE</span><b>✳</b><span>API INTEGRATIONS</span><b>✳</b></div></div>
 
     <section class="section about" id="sobre-mi">
-      <div class="section-kicker">01 / UN POCO SOBRE MÍ</div>
-      <div class="about-content"><h2>Me gusta crear tecnología que <em>hace la vida más fácil.</em></h2><div class="about-text"><p>Soy desarrollador de software enfocado en construir experiencias digitales útiles, desde interfaces web hasta aplicaciones móviles y APIs que conectan todo.</p><p>Trabajo tanto en frontend como backend. Me interesa entender el problema, plantear una solución clara y llevarla a producción cuidando la experiencia, el rendimiento y la funcionalidad.</p><p class="small-note">No se trata solo de escribir código. Se trata de construir herramientas que aporten valor.</p></div></div>
-    </section>
-
-    <section class="section projects" id="proyectos">
-      <div class="section-heading"><div><div class="section-kicker">02 / TRABAJO SELECCIONADO</div><h2>Proyectos que <em>hablan por sí solos.</em></h2></div><a class="text-link" href="https://github.com/perudev3?tab=repositories" target="_blank" rel="noreferrer">Ver GitHub completo ↗</a></div>
-      <div class="project-grid">
-        <article class="project-card project-featured"><div class="project-art art-pos"><div class="mock-app"><div class="mock-bar">KioPOS <span>● ● ●</span></div><div class="mock-body"><div class="mock-sidebar"></div><div class="mock-content"><b>Resumen de ventas</b><div class="mock-stats"><i></i><i></i><i></i></div><div class="mock-chart"></div></div></div></div><span class="art-label">01 — RETAIL / POS</span></div><div class="project-info"><div><h3>KioPOS</h3><p>Sistema de punto de venta para kioskos y pequeños negocios. Productos, inventario, ventas y administración en una experiencia web responsive.</p></div><div class="project-bottom"><span>Vue 3 · Vite · Supabase</span><a href="https://github.com/perudev3/kioskopos" target="_blank" rel="noreferrer" aria-label="Ver repositorio KioPOS">↗</a></div></div></article>
-        <article class="project-card"><div class="project-art art-billing"><div class="bill-sheet"><span>DOCUMENTO ELECTRÓNICO</span><b>F001 — 000024</b><div class="bill-line"></div><div class="bill-line short"></div><div class="bill-total">TOTAL&nbsp;&nbsp; S/ 1,250.00</div></div><span class="art-label">02 — FINTECH / API</span></div><div class="project-info"><div><h3>Facturación electrónica</h3><p>API REST multiempresa para comprobantes electrónicos, integración SUNAT, XML, CDR y documentos PDF.</p></div><div class="project-bottom"><span>Laravel 12 · PHP · MySQL · SUNAT</span><a href="https://github.com/perudev3/facturacion-api" target="_blank" rel="noreferrer" aria-label="Ver repositorio de facturación">↗</a></div></div></article>
-        <article class="project-card"><div class="project-art art-alert"><div class="map-card"><div class="map-road road-one"></div><div class="map-road road-two"></div><div class="map-pin">+</div><div class="map-tag">PIURA / ALERTA</div></div><span class="art-label">03 — IMPACTO SOCIAL</span></div><div class="project-info"><div><h3>Piura Alerta</h3><p>Plataforma comunitaria para compartir reportes ciudadanos y solicitudes de ayuda con mapa e imágenes.</p></div><div class="project-bottom"><span>Vue 3 · Cloudflare · D1 · R2</span><a href="https://github.com/perudev3/piura-alerta" target="_blank" rel="noreferrer" aria-label="Ver repositorio Piura Alerta">↗</a></div></div></article>
-        <article class="project-card"><div class="project-art art-mobile"><div class="phone"><div class="phone-notch"></div><div class="phone-screen"><span>youpass</span><b>Tu próximo<br>evento empieza aquí.</b><i>Descubre experiencias</i><div class="phone-button">Explorar</div></div></div><span class="art-label">04 — MOBILE APP</span></div><div class="project-info"><div><h3>YouPass</h3><p>Aplicación para eventos y compras, con frontend móvil y backend para gestionar la experiencia.</p></div><div class="project-bottom"><span>Quasar · Vue · Laravel</span><a href="https://github.com/perudev3/YouPass-App" target="_blank" rel="noreferrer" aria-label="Ver repositorio YouPass">↗</a></div></div></article>
+      <div class="section-kicker"><span>01</span> / QUIÉN ESTÁ DETRÁS DEL CÓDIGO</div>
+      <div class="about-grid">
+        <div class="about-heading"><p class="mini-label">HOLA, SOY SAMUEL 👋</p><h2>No solo escribo código.<br><em>Creo soluciones</em><br>que sí se usan.</h2></div>
+        <div class="about-copy"><p class="about-lead">Soy desarrollador de software y disfruto transformar problemas cotidianos en herramientas digitales claras, útiles y bien construidas.</p><p>Me muevo entre frontend, backend y desarrollo móvil. Me involucro en cada etapa: entender lo que necesitas, diseñar cómo debería funcionar, construirlo y llevarlo a producción.</p><p>Mi objetivo es simple: que la tecnología trabaje a favor de las personas y los negocios.</p><div class="signature">SAMUEL RIVAS <span>— DEVELOPER</span></div></div>
       </div>
-      <p class="projects-footnote">Una selección de proyectos y soluciones desarrolladas. Algunos repositorios contienen código privado o en evolución.</p>
+      <div class="value-cards"><div><span class="value-icon">✳</span><b>Enfoque real</b><small>Primero entiendo el problema, luego elijo la tecnología.</small></div><div><span class="value-icon">↗</span><b>De inicio a producción</b><small>Interfaces, lógica, datos e implementación.</small></div><div><span class="value-icon">◎</span><b>Hecho para crecer</b><small>Soluciones prácticas, mantenibles y escalables.</small></div></div>
     </section>
 
-    <section class="section skills" id="habilidades">
-      <div class="section-kicker">03 / MI STACK</div><div class="skills-layout"><h2>Herramientas para<br><em>hacer que suceda.</em></h2><div class="skill-groups">
-        <div class="skill-row"><span>01</span><div><h3>Frontend & Mobile</h3><p>Vue.js · JavaScript · Quasar · Capacitor · HTML · CSS · Responsive UI</p></div></div>
-        <div class="skill-row"><span>02</span><div><h3>Backend & APIs</h3><p>PHP · Laravel · REST APIs · Integraciones · Autenticación</p></div></div>
-        <div class="skill-row"><span>03</span><div><h3>Datos & servicios</h3><p>MySQL · PostgreSQL · Supabase · Cloudflare · Storage</p></div></div>
-        <div class="skill-row"><span>04</span><div><h3>Herramientas & flujo</h3><p>Git · GitHub · GitLab · Vite · Composer · despliegues web</p></div></div>
-      </div></div>
+    <section class="projects section" id="proyectos">
+      <div class="section-kicker"><span>02</span> / PROYECTOS SELECCIONADOS</div>
+      <div class="projects-intro"><div><p class="mini-label">MENOS PROMESAS. MÁS PRODUCTO.</p><h2>Trabajo que<br><em>puedes explorar.</em></h2></div><p>Una muestra de ideas convertidas en plataformas, herramientas y experiencias digitales.</p></div>
+      <div class="project-list">
+        <article class="project-card project-one reveal">
+          <a class="project-visual visual-pos" href="https://github.com/perudev3/kioskopos" target="_blank" rel="noreferrer" aria-label="Explorar KioPOS en GitHub">
+            <div class="browser-frame"><div class="browser-top"><span class="browser-dots">● ● ●</span><span>kiopos.app / dashboard</span><span>↗</span></div><div class="pos-layout"><aside><b>kp.</b><i></i><i></i><i></i><i></i></aside><div class="pos-main"><div class="pos-welcome"><small>MIÉRCOLES, 19 DIC</small><b>Resumen de ventas</b></div><div class="pos-kpis"><div><small>VENTAS HOY</small><b>S/ 1,280</b><em>↗ 12.8%</em></div><div><small>PRODUCTOS</small><b>248</b><em>En catálogo</em></div><div><small>PEDIDOS</small><b>36</b><em>Este día</em></div></div><div class="pos-chart"><span>RENDIMIENTO SEMANAL</span><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div></div></div><span class="visual-tag">01 / RETAIL TECH</span><span class="visual-arrow">↗</span>
+          </a>
+          <div class="project-detail"><div class="project-topline"><span>PLATAFORMA WEB · POS</span><span>01 — 04</span></div><h3>KioPOS</h3><p>Un punto de venta pensado para kioskos y pequeños comercios. Gestión de productos, inventario y ventas desde una interfaz clara y responsive.</p><div class="project-tags"><span>Vue</span><span>Vite</span><span>Supabase</span></div><a class="project-link" href="https://github.com/perudev3/kioskopos" target="_blank" rel="noreferrer">EXPLORAR PROYECTO <b>↗</b></a></div>
+        </article>
+        <article class="project-card project-two reveal">
+          <a class="project-visual visual-billing" href="https://github.com/perudev3/facturacion-api" target="_blank" rel="noreferrer" aria-label="Explorar API de facturación en GitHub">
+            <div class="invoice-ui"><div class="invoice-brand"><span>BF / CLOUD</span><b>FACTURACIÓN</b></div><div class="invoice-title">Comprobante<br><strong>electrónico.</strong></div><div class="invoice-lines"><i></i><i></i><i></i></div><div class="invoice-footer"><span>F001 — 000024</span><b>S/ 1,250.00</b></div><div class="invoice-stamp">SUNAT<br>✓ OK</div></div><span class="visual-tag">02 / BUSINESS AUTOMATION</span><span class="visual-arrow">↗</span>
+          </a>
+          <div class="project-detail"><div class="project-topline"><span>BACKEND · INTEGRACIÓN</span><span>02 — 04</span></div><h3>Facturación electrónica</h3><p>API multiempresa para emitir comprobantes electrónicos, conectar con SUNAT y gestionar XML, CDR y documentos PDF.</p><div class="project-tags"><span>Laravel</span><span>PHP</span><span>MySQL</span><span>SUNAT</span></div><a class="project-link" href="https://github.com/perudev3/facturacion-api" target="_blank" rel="noreferrer">EXPLORAR PROYECTO <b>↗</b></a></div>
+        </article>
+        <article class="project-card project-three reveal">
+          <a class="project-visual visual-alert" href="https://github.com/perudev3/piura-alerta" target="_blank" rel="noreferrer" aria-label="Explorar Piura Alerta en GitHub">
+            <div class="alert-ui"><div class="alert-map"><i class="map-road road-a"></i><i class="map-road road-b"></i><i class="map-road road-c"></i><span class="map-marker marker-a">!</span><span class="map-marker marker-b">+</span><span class="map-marker marker-c">!</span></div><div class="alert-panel"><small>PIURA ALERTA</small><b>Reportes ciudadanos</b><span><i></i> Inundación reportada</span><span><i></i> Solicitud de ayuda</span><span><i></i> Vía bloqueada</span></div></div><span class="visual-tag">03 / CIVIC TECH</span><span class="visual-arrow">↗</span>
+          </a>
+          <div class="project-detail"><div class="project-topline"><span>PLATAFORMA · IMPACTO SOCIAL</span><span>03 — 04</span></div><h3>Piura Alerta</h3><p>Una plataforma comunitaria para compartir reportes y solicitudes de ayuda, con mapa e imágenes para hacer visible lo que ocurre.</p><div class="project-tags"><span>Vue</span><span>Cloudflare</span><span>D1</span><span>R2</span></div><a class="project-link" href="https://github.com/perudev3/piura-alerta" target="_blank" rel="noreferrer">EXPLORAR PROYECTO <b>↗</b></a></div>
+        </article>
+        <article class="project-card project-four reveal">
+          <a class="project-visual visual-mobile" href="https://github.com/perudev3/YouPass-App" target="_blank" rel="noreferrer" aria-label="Explorar YouPass en GitHub">
+            <div class="mobile-scene"><div class="mobile-orb"></div><div class="app-phone"><div class="app-notch"></div><div class="app-screen"><span>youpass<span class="app-star">✳</span></span><small>VIVE ALGO NUEVO</small><b>Tu próximo<br>plan empieza<br><em>aquí.</em></b><div class="app-event"><i></i><span>EVENTOS CERCA DE TI</span></div><div class="app-cta">Descubrir experiencias ↗</div></div></div><div class="mobile-caption">EXPERIENCES<br>IN YOUR POCKET</div></div><span class="visual-tag">04 / MOBILE EXPERIENCE</span><span class="visual-arrow">↗</span>
+          </a>
+          <div class="project-detail"><div class="project-topline"><span>APLICACIÓN MÓVIL</span><span>04 — 04</span></div><h3>YouPass</h3><p>Experiencia móvil orientada a eventos y compras, conectando la interfaz de usuario con servicios backend.</p><div class="project-tags"><span>Quasar</span><span>Vue</span><span>Laravel</span><span>Capacitor</span></div><a class="project-link" href="https://github.com/perudev3/YouPass-App" target="_blank" rel="noreferrer">EXPLORAR PROYECTO <b>↗</b></a></div>
+        </article>
+      </div>
+      <div class="github-banner"><div><span class="github-mark">⌘</span><p><b>¿Quieres ver más código?</b><small>Explora otros proyectos y experimentos en GitHub.</small></p></div><a href="https://github.com/perudev3?tab=repositories" target="_blank" rel="noreferrer">VER REPOSITORIOS <span>↗</span></a></div>
+      <p class="project-disclaimer">Proyectos seleccionados de mi trabajo. Algunas plataformas continúan evolucionando y ciertos repositorios pueden ser privados.</p>
     </section>
 
-    <section class="section services"><div class="section-kicker">04 / QUÉ PUEDO DESARROLLAR</div><h2>Tu próximo proyecto<br><em>puede empezar aquí.</em></h2><div class="service-grid"><div><span>↗ 01</span><h3>Desarrollo web</h3><p>Landing pages, plataformas, paneles administrativos y sistemas a medida.</p></div><div><span>↗ 02</span><h3>Apps móviles</h3><p>Aplicaciones Android y experiencias móviles conectadas a tus servicios.</p></div><div><span>↗ 03</span><h3>Sistemas de negocio</h3><p>POS, inventario, gestión, facturación y herramientas para automatizar procesos.</p></div><div><span>↗ 04</span><h3>APIs & integraciones</h3><p>Backends, servicios REST e integración con plataformas externas.</p></div></div></section>
+    <section class="stack section" id="stack">
+      <div class="section-kicker"><span>03</span> / TECNOLOGÍAS QUE USO</div>
+      <div class="stack-heading"><h2>La herramienta correcta<br><em>para cada desafío.</em></h2><p>Un stack versátil para construir experiencias completas, desde la interfaz hasta la infraestructura.</p></div>
+      <div class="stack-grid">
+        <div class="stack-card stack-featured"><span class="stack-number">01 / FRONTEND</span><div class="stack-symbol">◈</div><h3>Interfaces que conectan.</h3><p>Experiencias rápidas, accesibles y adaptables a cualquier pantalla.</p><div class="tech-list"><span>Vue.js</span><span>JavaScript</span><span>Quasar</span><span>HTML & CSS</span><span>Vite</span></div></div>
+        <div class="stack-card"><span class="stack-number">02 / BACKEND</span><div class="stack-symbol">⌘</div><h3>Lógica que resuelve.</h3><p>Reglas de negocio, servicios e integraciones robustas.</p><div class="tech-list"><span>PHP</span><span>Laravel</span><span>REST APIs</span><span>Composer</span></div></div>
+        <div class="stack-card"><span class="stack-number">03 / MOBILE</span><div class="stack-symbol">▣</div><h3>Más allá del navegador.</h3><p>Aplicaciones móviles conectadas a servicios reales.</p><div class="tech-list"><span>Quasar</span><span>Capacitor</span><span>Android</span></div></div>
+        <div class="stack-card"><span class="stack-number">04 / DATA & CLOUD</span><div class="stack-symbol">◉</div><h3>Datos siempre disponibles.</h3><p>Almacenamiento, bases de datos y despliegues.</p><div class="tech-list"><span>MySQL</span><span>PostgreSQL</span><span>Supabase</span><span>Cloudflare</span></div></div>
+      </div>
+      <div class="workflow"><span>MI FLUJO DE TRABAJO</span><b>ENTENDER</b><i>→</i><b>DISEÑAR</b><i>→</i><b>DESARROLLAR</b><i>→</i><b>LANZAR</b></div>
+    </section>
 
-    <section class="contact" id="contacto"><div class="section-kicker">05 / HAGAMOS ALGO BUENO</div><h2>¿Tienes una idea?<br><em>Hablemos.</em></h2><p>Cuéntame qué necesitas. Podemos convertir ese problema o esa idea en un producto digital.</p><div class="contact-actions"><a class="button button-light" href="https://github.com/perudev3" target="_blank" rel="noreferrer">Conectar en GitHub ↗</a><a class="contact-link" href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a></div><div class="contact-bottom"><span>Samuel Rivas · Full Stack Developer</span><span>Piura, Perú</span><a href="#inicio">VOLVER ARRIBA ↑</a></div></section>
+    <section class="services section">
+      <div class="section-kicker"><span>04</span> / EN QUÉ PUEDO AYUDARTE</div><div class="services-head"><h2>Construyamos algo<br><em>que mueva tu negocio.</em></h2><p>No necesitas adaptarte a un software genérico. Podemos crear una solución que se ajuste a tu forma de trabajar.</p></div>
+      <div class="service-list"><div><span>01</span><b>Plataformas y sitios web</b><small>Landing pages, portales, paneles y sistemas web.</small><i>↗</i></div><div><span>02</span><b>Aplicaciones móviles</b><small>Apps Android y experiencias móviles conectadas.</small><i>↗</i></div><div><span>03</span><b>Sistemas para negocios</b><small>Ventas, inventario, gestión y automatización.</small><i>↗</i></div><div><span>04</span><b>APIs e integraciones</b><small>Backends, servicios REST y conexión entre plataformas.</small><i>↗</i></div></div>
+    </section>
+
+    <section class="contact" id="contacto"><div class="contact-shape"></div><div class="contact-content"><div class="section-kicker"><span>05</span> / TU IDEA PUEDE SER EL PRÓXIMO PROYECTO</div><p class="mini-label">¿LO CONVERSAMOS?</p><h2>Hagamos que<br><em>pase.</em></h2><p class="contact-copy">Cuéntame qué tienes en mente. Me encantará conocer tu proyecto y pensar cómo convertirlo en algo real.</p><div class="contact-actions"><a class="button button-light" href="https://github.com/perudev3" target="_blank" rel="noreferrer">Conectar en GitHub <span>↗</span></a><a class="contact-social" href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a></div></div><div class="contact-bottom"><span>© <span id="year"></span> SAMUEL RIVAS</span><span>DISEÑADO Y DESARROLLADO CON INTENCIÓN.</span><a href="#inicio">VOLVER ARRIBA ↑</a></div></section>
   </main>
-  <footer><span>© <span id="year"></span> Samuel Rivas</span><span>Hecho con intención y código.</span></footer>
   <script src="script.js"></script>
 </body>
 </html>
