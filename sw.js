@@ -1,7 +1,7 @@
-const CACHE_NAME = 'samuel-rivas-portfolio-v5';
+const CACHE_NAME = 'samuel-rivas-portfolio-v6';
 const APP_SHELL = [
-  './index.html?pwa=20261220-7',
-  './styles.css?v=20261220-5',
+  './index.html?pwa=20261221-1',
+  './styles.css?v=20261221-1',
   './script.js?v=20261220-pwa',
   './manifest.webmanifest',
   './assets/pwa-192.svg',
@@ -22,7 +22,7 @@ self.addEventListener('fetch', event => {
     event.respondWith(fetch(request, {cache: 'no-store'}).then(response => {
       if (response && response.ok) caches.open(CACHE_NAME).then(cache => cache.put(request, response.clone()));
       return response;
-    }).catch(() => caches.match(request).then(cached => cached || caches.match('./index.html?pwa=20261220-7'))));
+    }).catch(() => caches.match(request).then(cached => cached || caches.match('./index.html?pwa=20261221-1'))));
     return;
   }
   event.respondWith(caches.match(request).then(cached => {
