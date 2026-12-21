@@ -1,10 +1,10 @@
 {
-  "id": "./tarjeta.html",
+  "id": "./",
   "name": "Samuel Rivas — Desarrollador web y móvil",
   "short_name": "Samuel Rivas",
   "description": "Portafolio profesional de Samuel Rivas: desarrollo web, sistemas y aplicaciones móviles.",
   "lang": "es-PE",
-  "start_url": "./tarjeta.html?pwa=20261220-6",
+  "start_url": "./index.html?pwa=20261220-7",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
