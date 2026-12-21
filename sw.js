@@ -1,4 +1,4 @@
-const CACHE_NAME = 'samuel-rivas-portfolio-v6';
+const CACHE_NAME = 'samuel-rivas-portfolio-v7';
 const APP_SHELL = [
   './index.html?pwa=20261221-1',
   './styles.css?v=20261221-1',
