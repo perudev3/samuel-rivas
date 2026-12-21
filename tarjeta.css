@@ -20,3 +20,6 @@ footer{background:#263d35;color:#f7f5ef;border-radius:5px;padding:48px 5% 20px;d
 .install-help{position:fixed;z-index:99;left:50%;bottom:22px;transform:translate(-50%,20px);width:min(92%,460px);padding:15px 18px;border-radius:12px;background:#10251f;color:#fff;font:500 13px/1.55 var(--body);box-shadow:0 12px 40px #10251f35;opacity:0;pointer-events:none;transition:.25s}
 .install-help.visible{opacity:1;transform:translate(-50%,0)}
 @media(max-width:600px){.top-actions{gap:6px}.install-cta{padding:10px 9px;font-size:8px}.top-contact{padding:10px 11px;font-size:8px}}
+
+/* El CTA instala el portafolio completo, no la tarjeta anterior. */
+.install-cta{white-space:nowrap}
