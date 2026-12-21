@@ -1,20 +1,20 @@
 {
-  "id": "./tarjeta.html",
-  "name": "Samuel Rivas — Tarjeta digital",
+  "id": "./",
+  "name": "Samuel Rivas — Desarrollador web y móvil",
   "short_name": "Samuel Rivas",
-  "description": "Tarjeta profesional de Samuel Rivas, desarrollador web y móvil.",
+  "description": "Portafolio profesional de Samuel Rivas: desarrollo web, sistemas y aplicaciones móviles.",
   "lang": "es-PE",
-  "start_url": "./tarjeta.html",
+  "start_url": "./index.html?pwa=1",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#f5f3ee",
+  "orientation": "any",
+  "background_color": "#0b1424",
   "theme_color": "#0b1424",
   "icons": [
     {"src": "./assets/pwa-192.svg", "sizes": "192x192", "type": "image/svg+xml", "purpose": "any"},
     {"src": "./assets/pwa-512.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "any"}
   ],
   "shortcuts": [
-    {"name": "Portafolio completo", "short_name": "Portafolio", "url": "./index.html"}
+    {"name": "Tarjeta digital", "short_name": "Tarjeta", "url": "./tarjeta.html"}
   ]
 }
