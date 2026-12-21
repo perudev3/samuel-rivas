@@ -10,3 +10,13 @@ footer{background:#263d35;color:#f7f5ef;border-radius:5px;padding:48px 5% 20px;d
 @media(max-width:800px){.page{padding:0 6%}.intro{gap:5%;padding:70px 0}.intro h1{font-size:clamp(53px,8vw,76px)}.portrait-card{height:330px}.services{grid-template-columns:1fr;gap:15px}.section-label{padding:0}.projects{padding:80px 0}.project-visual{height:220px}.about-content{gap:6%}}
 @media(max-width:560px){.page{padding:0 5%}.topbar{height:72px}.availability{font-size:7px;letter-spacing:.6px}.top-contact{font-size:8px;padding:10px 12px}.intro{grid-template-columns:1fr;gap:36px;padding:58px 0 55px}.intro h1{font-size:clamp(57px,12vw,75px);margin:22px 0 17px}.summary{font-size:13px;line-height:1.8}.portrait-card{height:270px;max-width:100%}.sr-symbol{font-size:130px}.services{padding:22px 0}.service-list{gap:7px}.service-list span{font-size:10px;padding:9px 11px}.projects{padding:70px 0}.projects-heading{display:block;margin-bottom:24px}.projects-heading h2,.about h2{font-size:53px}.projects-heading>p{margin-top:12px}.project-grid{grid-template-columns:1fr;gap:28px}.project-visual{height:235px}.project-info h3{font-size:21px}.project-info p{font-size:10px}.project-type{font-size:7px}.fiscora-preview{width:72%;height:76%;padding:22px}.fiscora-preview strong{font-size:31px}.about{padding:27px 0 70px}.about-content{grid-template-columns:1fr;gap:22px;padding-top:25px}.about-content>div>p{font-size:12px}footer{padding:35px 6% 18px;grid-template-columns:1fr;gap:22px;margin-bottom:12px}footer h2{font-size:60px}.footer-cta{justify-self:start;padding:14px 17px}.footer-bottom{gap:12px;flex-wrap:wrap;font-size:7px}.footer-bottom span:nth-child(2){margin-left:auto}.footer-bottom a{width:100%}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+
+/* Instalación PWA y ayuda de instalación */
+.top-actions{display:flex;align-items:center;gap:10px}
+.install-cta{border:1px solid #b9c9c0;background:transparent;color:var(--green-dark);border-radius:30px;padding:12px 15px;font:600 9px var(--body);letter-spacing:1.1px;cursor:pointer;transition:.2s}
+.install-cta:hover{background:var(--green-dark);color:#fff;border-color:var(--green-dark)}
+.install-cta[hidden]{display:none}
+.install-help{position:fixed;z-index:99;left:50%;bottom:22px;transform:translate(-50%,20px);width:min(92%,460px);padding:15px 18px;border-radius:12px;background:#10251f;color:#fff;font:500 13px/1.55 var(--body);box-shadow:0 12px 40px #10251f35;opacity:0;pointer-events:none;transition:.25s}
+.install-help.visible{opacity:1;transform:translate(-50%,0)}
+@media(max-width:600px){.top-actions{gap:6px}.install-cta{padding:10px 9px;font-size:8px}.top-contact{padding:10px 11px;font-size:8px}}
