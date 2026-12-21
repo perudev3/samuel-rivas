@@ -24,11 +24,5 @@
       "purpose": "any"
     }
   ],
-  "shortcuts": [
-    {
-      "name": "Tarjeta digital",
-      "short_name": "Tarjeta",
-      "url": "./tarjeta.html"
-    }
-  ]
+  "shortcuts": []
 }
