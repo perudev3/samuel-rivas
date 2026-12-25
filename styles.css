@@ -504,3 +504,4 @@ details p { padding: 0 22px 22px; color: var(--muted); }
 .repo-private > div { flex: 1 1 100%; }
 .repo-private > p { flex: 1 1 380px; margin-top: 0; }
 .repo-private > .link-wa-light { margin-top: 0; padding-top: 0; }
+.repo:not(.repo-private) > .link-wa-light { color: #0d6b36; }
