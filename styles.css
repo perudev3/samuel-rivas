@@ -507,8 +507,10 @@ details p { padding: 0 22px 22px; color: var(--muted); }
 .repo:not(.repo-private) > .link-wa-light { color: #0d6b36; }
 
 /* ---------- QR para compartir el portafolio ---------- */
-.btn-qr { background: #fff; color: var(--ink); border-color: var(--line); }
-.btn-qr:hover { background: #f1f4f8; }
+.btn-qr { background: rgba(79, 227, 211, .14); color: var(--cyan); border-color: rgba(79, 227, 211, .6); }
+.btn-qr:hover { background: rgba(79, 227, 211, .26); border-color: var(--cyan); box-shadow: 0 8px 24px rgba(79, 227, 211, .18); }
+.btn-qr:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; }
+.btn-qr .ico { width: 22px; height: 22px; }
 .qr-dialog { width: min(420px, calc(100% - 32px)); padding: 0; border: 0; border-radius: 24px; background: #fff; color: var(--text); box-shadow: 0 30px 80px rgba(11, 20, 36, .45); }
 .qr-dialog::backdrop { background: rgba(11, 20, 36, .72); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
 .qr-dialog[open] { animation: qr-in .25s ease; }
@@ -527,3 +529,4 @@ details p { padding: 0 22px 22px; color: var(--muted); }
 @keyframes qr-in { from { opacity: 0; transform: translateY(12px) scale(.98); } }
 @media (max-width: 520px) { .hero-actions .btn-lg[data-qr-open] { width: 100%; } }
 
+@media (max-width: 640px) { .contact-main .btn-qr { margin-top: 12px; } }
