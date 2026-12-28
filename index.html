@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=20261225-1">
+  <link rel="stylesheet" href="./styles.css?v=20261228-1">
   <script>document.documentElement.classList.add('js')</script>
 
   <!-- Datos estructurados para buscadores -->
@@ -88,6 +88,7 @@
           <div class="hero-actions">
             <a class="btn btn-wa btn-lg" href="https://wa.me/51940182733?text=Hola%20Samuel%2C%20vi%20tu%20portafolio%20y%20quiero%20conversar%20sobre%20un%20proyecto." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Cuéntame tu proyecto</a>
             <a class="btn btn-ghost btn-lg" href="#proyectos">Ver proyectos <span aria-hidden="true">↓</span></a>
+            <button class="btn btn-ghost btn-lg" type="button" data-qr-open><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v1M14 20h1M18 18h3v3h-3z"/></svg>Compartir mi QR</button>
           </div>
           <ul class="checks">
             <li>Cotización sin compromiso</li>
@@ -598,6 +599,7 @@
             <h2>¿Hablamos de <em>tu proyecto?</em></h2>
             <p class="lead">Escríbeme por WhatsApp y cuéntame qué necesitas. Te respondo con ideas claras y una propuesta a tu medida, sin compromiso.</p>
             <a class="btn btn-wa btn-lg" href="https://wa.me/51940182733?text=Hola%20Samuel%2C%20vi%20tu%20portafolio%20y%20quiero%20conversar%20sobre%20un%20proyecto." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Escribir por WhatsApp</a>
+            <button class="btn btn-qr btn-lg" type="button" data-qr-open><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v1M14 20h1M18 18h3v3h-3z"/></svg>Mostrar mi QR</button>
           </div>
           <ul class="contact-data">
             <li><span>WhatsApp</span><a href="https://wa.me/51940182733" target="_blank" rel="noopener">+51 940 182 733</a></li>
@@ -617,11 +619,28 @@
     </div>
   </footer>
 
+  <!-- Cuadro con el QR del portafolio -->
+  <dialog class="qr-dialog" id="qr-dialog" aria-labelledby="qr-title">
+    <div class="qr-box">
+      <button class="qr-close" type="button" data-qr-close aria-label="Cerrar">×</button>
+      <p class="eyebrow">Comparte mi portafolio</p>
+      <h2 id="qr-title">Escanea y <em>míralo en tu celular</em></h2>
+      <img class="qr-img" src="./assets/qr-portafolio.svg" alt="Código QR que abre el portafolio de Samuel Rivas" width="264" height="264">
+      <p class="qr-url"><a href="https://perudev3.github.io/samuel-rivas/">perudev3.github.io/samuel-rivas</a></p>
+      <div class="qr-actions">
+        <a class="btn btn-dark" href="./assets/qr-portafolio.png" download="qr-samuel-rivas.png">Descargar QR</a>
+        <button class="btn btn-soft" type="button" data-qr-copy>Copiar enlace</button>
+        <button class="btn btn-soft" type="button" data-qr-share hidden>Compartir</button>
+      </div>
+      <p class="qr-status" role="status" aria-live="polite"></p>
+    </div>
+  </dialog>
+
   <!-- Botón flotante de WhatsApp -->
   <a class="wa-float" href="https://wa.me/51940182733?text=Hola%20Samuel%2C%20vi%20tu%20portafolio%20y%20quiero%20conversar%20sobre%20un%20proyecto." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
     <svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span>Escríbeme</span>
   </a>
 
-  <script src="./script.js?v=20261220-pwa" defer></script>
+  <script src="./script.js?v=20261228-1" defer></script>
 </body>
 </html>

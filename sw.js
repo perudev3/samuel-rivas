@@ -1,12 +1,14 @@
-const CACHE_NAME = 'samuel-rivas-portfolio-v9';
+const CACHE_NAME = 'samuel-rivas-portfolio-v10';
 const APP_SHELL = [
-  './index.html?pwa=20261225-1',
-  './styles.css?v=20261225-1',
-  './script.js?v=20261220-pwa',
+  './index.html?pwa=20261228-1',
+  './styles.css?v=20261228-1',
+  './script.js?v=20261228-1',
   './manifest.webmanifest',
   './assets/pwa-192.svg',
   './assets/pwa-512.svg',
-  './assets/favicon.svg'
+  './assets/favicon.svg',
+  './assets/qr-portafolio.svg',
+  './assets/qr-portafolio.png'
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)).then(() => self.skipWaiting()));
@@ -22,7 +24,7 @@ self.addEventListener('fetch', event => {
     event.respondWith(fetch(request, {cache: 'no-store'}).then(response => {
       if (response && response.ok) caches.open(CACHE_NAME).then(cache => cache.put(request, response.clone()));
       return response;
-    }).catch(() => caches.match(request).then(cached => cached || caches.match('./index.html?pwa=20261225-1'))));
+    }).catch(() => caches.match(request).then(cached => cached || caches.match('./index.html?pwa=20261228-1'))));
     return;
   }
   event.respondWith(caches.match(request).then(cached => {

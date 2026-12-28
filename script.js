@@ -76,6 +76,32 @@
     img.addEventListener('error', () => img.remove());
     if (img.complete) check();
   });
+
+  /* QR del portafolio: abrir/cerrar, copiar el enlace y compartir */
+  const qrDialog = document.getElementById('qr-dialog');
+  if (qrDialog) {
+    const SITE = 'https://perudev3.github.io/samuel-rivas/';
+    const status = qrDialog.querySelector('.qr-status');
+    const say = (t) => { status.textContent = t; };
+    $$('[data-qr-open]').forEach((b) => b.addEventListener('click', () => {
+      say('');
+      if (typeof qrDialog.showModal === 'function') qrDialog.showModal(); else qrDialog.setAttribute('open', '');
+    }));
+    const close = () => (qrDialog.close ? qrDialog.close() : qrDialog.removeAttribute('open'));
+    qrDialog.querySelector('[data-qr-close]').addEventListener('click', close);
+    qrDialog.addEventListener('click', (e) => { if (e.target === qrDialog) close(); });
+    qrDialog.querySelector('[data-qr-copy]').addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(SITE); say('Enlace copiado'); }
+      catch { say('No se pudo copiar. Mantén presionado el enlace para copiarlo.'); }
+    });
+    const share = qrDialog.querySelector('[data-qr-share]');
+    if (navigator.share) {
+      share.hidden = false;
+      share.addEventListener('click', () => {
+        navigator.share({ title: 'Samuel Rivas · Desarrollador web & móvil', text: 'Mira el portafolio de Samuel Rivas', url: SITE }).catch(() => {});
+      });
+    }
+  }
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
   }
